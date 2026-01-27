@@ -1,3 +1,3 @@
 The Battery is a new redstone component. When powered, it can send a redstone pulse horizontally or vertically using Copper Rods. This allows the pulse to be transferred to another battery or to a Copper Clock to reset its timer. While batteries don't output redstone power directly, a comparator can be used to read their state, emitting a signal strength of 15 when they’re powered and 0 when they’re not.
 
-<img src="https://github.com/user-attachments/assets/c730bc9a-b6d5-4b9c-9a86-cf1f0187d176" />
+<img src="https://github.com/user-attachments/assets/7dea2eda-5ccf-447b-8cd0-5b6d28cf76c2" />
