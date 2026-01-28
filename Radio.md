@@ -4,7 +4,7 @@ The Radio is a new item that can be paired with the Relay. After pairing, the Ra
 
 ### Relay Availability
 
-If the paired Relay is destroyed or if [the chunk that it's in is no longer loaded](https://minecraft.wiki/w/Chunk#Chunk_loading), a notification stating "Relay is unavailable" will be displayed to the player.
+If the paired Relay is destroyed or if the chunk that it's in is [no longer loaded](https://minecraft.wiki/w/Chunk#Chunk_loading), a notification stating "Relay is unavailable" will be displayed to the player.
 
 ### Duplication and Resetting
 
