@@ -1,4 +1,6 @@
-The Copper Upgrade Kit is a new non-craftable item that allows upgrading various blocks and items to their Copper counterpart. While Copper Upgrade Kit's cannot be crafted or duplicated, they can be repaired using Copper Ingots.
+<img src="https://github.com/user-attachments/assets/a615eab1-19d1-4d36-b64b-7e277008ae8d" />
+
+The Copper Upgrade Kit is a new non-craftable item that allows upgrading various blocks and items to their Copper counterpart. While Copper Upgrade Kits cannot be crafted or duplicated, they can be repaired using Copper Ingots.
 
 ## Obtaining
 
