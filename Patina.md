@@ -1,0 +1,1 @@
+Patina is a new item that drops when scraping oxidized blocks. It can then be applied to other Copper Blocks to advance the oxidation level.
