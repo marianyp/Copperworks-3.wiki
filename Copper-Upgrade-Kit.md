@@ -16,7 +16,7 @@ The Copper Upgrade Kit can be found in:
 
 | Block / Item | Converts To | Apply in Smithing Table | Apply in World |
 | --- | --- | --- | --- |
-| [Netherite Boots](https://minecraft.wiki/w/Netherite_Boots) | Rocket Boots | ✅ | ❌ |
+| [Netherite Boots](https://minecraft.wiki/w/Netherite_Boots) | [Rocket Boots](https://github.com/marianyp/Copperworks-3/wiki/Rocket-Boots) | ✅ | ❌ |
 | [Barrel](https://minecraft.wiki/w/Barrel) | [Copper Barrel](https://github.com/marianyp/Copperworks-3/wiki/Copper-Barrel) | ❌ | ✅ |
 | [Chest](https://minecraft.wiki/w/Chest) | [Copper Chest](https://minecraft.wiki/w/Copper_Chest) | ❌ | ✅ |
 | [Lever](https://minecraft.wiki/w/Lever) | [Copper Lever](https://github.com/marianyp/Copperworks-3/wiki/Copper-Lever) | ❌ | ✅ |
