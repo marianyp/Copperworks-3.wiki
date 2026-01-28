@@ -4,7 +4,7 @@ The Relay is a new dynamic block that adds new wireless features. There are 4 Re
 
 ## Relay
 
-The default variant has no functionality but is used for obtaining the other 3 variants. Can be obtained via crafting.
+The default variant has no functionality but is used for obtaining the other 3 variants. It can be obtained via crafting.
 
 ## Bound Relay
 
