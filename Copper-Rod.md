@@ -1,0 +1,1 @@
+Copperworks renames the [Lightning Rod](https://minecraft.wiki/w/Lightning_Rod) to Copper Rod. It functions exactly the same as the vanilla [Lightning Rod](https://minecraft.wiki/w/Lightning_Rod), with the added ability to transmit [Battery](https://github.com/marianyp/Copperworks-3/wiki/Battery) pulses.
