@@ -12,7 +12,7 @@ Right-clicking a Relay with an Amethyst Shard gives you an Amethyst-Piece. This 
 
 ## Radio Relay
 
-Right-clicking a Relay with a [Radio](https://github.com/marianyp/Copperworks-3/wiki/Radio) pairs the Radio to the Relay. The Radio can then be right-clicked, causing its paired Relay to emit a quick redstone pulse.
+Right-clicking a Relay with a [Radio](https://github.com/marianyp/Copperworks-3/wiki/Radio) pairs the Radio to the Relay. The Radio can then be right-clicked, causing its paired Relay to emit a quick redstone pulse. However, the Radio Relay must be in a loaded chunk in order for a radio to trigger it.
 
 ## Ender Relay
 
