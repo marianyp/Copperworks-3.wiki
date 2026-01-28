@@ -2,6 +2,10 @@
 
 The Radio is a new item that can be paired with the Relay. After pairing, the Radio can then be right-clicked, causing its paired Relay to emit a quick redstone pulse. Crouching while holding a paired Radio highlights its paired Relay in the world.
 
+### Relay Availability
+
 If the paired Relay is destroyed or if [the chunk that it's in is no longer loaded](https://minecraft.wiki/w/Chunk#Chunk_loading), a notification stating "Relay is unavailable" will be displayed to the player.
+
+### Duplication and Resetting
 
 Radios can be duplicated by placing a paired Radio and a non-paired Radio in a crafting grid. Alternatively, placing a single paired Radio in a crafting grid will unpair it.
