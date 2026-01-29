@@ -8,7 +8,7 @@ The Muffler is a new utility block that mutes sounds in a defined area. If a sou
 
 ## Radius
 
-By default, a Muffler has a 16-block radius. When entering or exiting this radius, a brief text display appears. However, the radius for a Muffler can be configured by using a redstone signal. The stronger the signal, the smaller the radius. For example, a fully powered redstone signal (i.e., a signal strength of 15) mutes sounds within only a 1-block radius. For a detailed mapping of each possible radius configuration, see the table below.
+By default, a Muffler has a 16-block radius. When entering or exiting this radius, a brief text display appears. However, the radius for a Muffler can be configured by using a redstone signal. The stronger the signal, the smaller the radius. For example, a signal strength of 15 mutes all sounds within a 1-block radius. For a detailed mapping of each possible radius configuration, see the table below.
 
 <br />
 
