@@ -1,3 +1,3 @@
 Copperworks adds the ability to degrade Copper Blocks using Splash or Lingering Water Bottles. This also works with Splash and Lingering [Mundane](https://minecraft.wiki/w/Mundane_Potion), [Thick](https://minecraft.wiki/w/Thick_Potion), and [Awkward](https://minecraft.wiki/w/Awkward_Potion) potions. Upon splashing, blocks within a roughly 3x3x3 area will be degraded.
 
-This feature can be disabled using the `waterPotionsDegradeBlocks` game rule, which is enabled by default.
+This feature can be disabled using the `waterPotionsDegradeBlocks` game rule, or `water_potions_degrade_blocks` for Minecraft version 1.21.11 and up. This gamerule is enabled by default.
